@@ -1,0 +1,151 @@
+
+==============================================================================
+PARTE 1: CATÁLOGO GENERADO (50 productos, orden original)
+==============================================================================
+  ID  Nombre                            Categoría        Precio  Stock  Calif.
+  20  Cuerda para Saltar XL Andes       Deportes     $   368.80    101     2.0
+  14  Biografía de Algodón Nova         Libros       $    18.58    234     4.2
+  45  Novela Familiar Atlas             Libros       $    79.78    144     3.8
+  41  Atlas de Algodón Nova             Libros       $    14.09     11     2.2
+  49  Pesas Pro Atlas                   Deportes     $   234.76    122     4.1
+  23  Organizador Premium Cóndor        Hogar        $    24.76     81     4.7
+  13  Cojín Edición Especial Zenit      Hogar        $   201.99    205     2.7
+   5  Atlas Familiar Andes              Libros       $    66.73     45     3.2
+   4  Kit de Ciencia Ultra Brisa        Juguetes     $    40.20    128     2.4
+  34  Toalla Inalámbrico Cóndor         Hogar        $   204.76    109     1.9
+   7  Juego de Mesa Pro Zenit           Juguetes     $    77.72    204     4.6
+  33  Guía de Viaje Ecológico Atlas     Libros       $    30.15     90     2.3
+  32  Florero Básico Andes              Hogar        $    98.25     95     2.4
+  47  Cómic Edición Especial Nova       Libros       $    66.61     57     1.6
+  22  Enciclopedia Compacto Zenit       Libros       $    63.93     69     3.2
+  19  Pelota Saltarina Premium Zenit    Juguetes     $   165.21     47     1.0
+  24  Mat de Yoga Edición Especial AtlasDeportes     $   238.50     76     3.1
+  16  Licuadora Edición Especial Nova   Hogar        $   208.52    162     2.8
+   8  Casco XL Andes                    Deportes     $   259.28    251     2.6
+   1  Smartwatch Edición Especial Andes Electrónica  $  1150.50    284     2.7
+  42  Cámara Web Compacto Brisa         Electrónica  $   416.31    233     3.4
+  25  Sudadera de Algodón Andes         Ropa         $    61.45     37     1.2
+  30  Balón Ecológico Vértice           Deportes     $   293.91     10     1.5
+  39  Carro a Control Ultra Andes       Juguetes     $    92.66    141     3.4
+  11  Laptop Básico Zenit               Electrónica  $   193.70    117     4.4
+  40  Tablet Pro Pacífico               Electrónica  $   346.50     32     1.1
+  29  Pantalón Edición Especial Atlas   Ropa         $     9.94     88     1.2
+  37  Bicicleta Compacto Cóndor         Deportes     $   340.75    284     1.5
+  38  Libro de Cocina Básico Pacífico   Libros       $    14.90     30     4.0
+  28  Chaqueta Compacto Vértice         Ropa         $    67.86    172     2.8
+  48  Teclado de Algodón Pacífico       Electrónica  $   684.12    154     1.1
+   3  Laptop Inalámbrico Andes          Electrónica  $   380.53     50     2.8
+  12  Cargador Ultra Zenit              Electrónica  $   931.73    279     2.0
+   6  Biografía Ecológico Pacífico      Libros       $    79.61    295     2.2
+   9  Mat de Yoga XL Atlas              Deportes     $   341.44    245     3.1
+  21  Balón Mini Cóndor                 Deportes     $   403.40    182     1.6
+  46  Libro de Cocina Deluxe Atlas      Libros       $    32.78     10     3.2
+  27  Guía de Viaje Pro Andes           Libros       $    47.79    238     3.3
+  31  Bicicleta Mini Pacífico           Deportes     $   102.10     95     2.6
+  50  Bloques Mini Pacífico             Juguetes     $    35.46     14     3.6
+  18  Kit de Ciencia Inalámbrico Cóndor Juguetes     $   162.87    189     1.4
+  43  Yo-yo de Algodón Atlas            Juguetes     $    58.93    110     3.4
+   2  Cuerda para Saltar XL Zenit       Deportes     $   452.35    300     2.8
+  15  Reloj de Pared Clásico Cóndor     Hogar        $   174.38    238     3.0
+  10  Laptop Clásico Pacífico           Electrónica  $  1065.38    267     4.5
+  17  Cargador Familiar Cóndor          Electrónica  $   594.26     93     4.9
+  26  Libro de Python Mini Nova         Libros       $     8.14    243     2.3
+  36  Diccionario Pro Vértice           Libros       $    15.20    143     3.2
+  44  Cafetera Ultra Brisa              Hogar        $   215.87    128     2.6
+  35  Cargador Ultra Brisa              Electrónica  $   536.31     93     4.8
+
+==============================================================================
+PARTE 2: ORDENAMIENTO (tiempo promedio por ordenamiento, en µs)
+==============================================================================
+
+Criterio: Precio (ascendente)
+  Algoritmo      Tiempo (µs)   Comparaciones  Correcto
+  Merge Sort           37.92             219        Sí
+  Quick Sort           26.04             313        Sí
+  Heap Sort            44.19             420        Sí
+  -> Más eficiente: Quick Sort
+  Primeros 5:
+      26  Libro de Python Mini Nova         Libros       $     8.14    243     2.3
+      29  Pantalón Edición Especial Atlas   Ropa         $     9.94     88     1.2
+      41  Atlas de Algodón Nova             Libros       $    14.09     11     2.2
+      38  Libro de Cocina Básico Pacífico   Libros       $    14.90     30     4.0
+      36  Diccionario Pro Vértice           Libros       $    15.20    143     3.2
+
+Criterio: Calificación (descendente)
+  Algoritmo      Tiempo (µs)   Comparaciones  Correcto
+  Merge Sort           38.10             223        Sí
+  Quick Sort           28.03             334        Sí
+  Heap Sort            43.92             415        Sí
+  -> Más eficiente: Quick Sort
+  Primeros 5:
+      17  Cargador Familiar Cóndor          Electrónica  $   594.26     93     4.9
+      35  Cargador Ultra Brisa              Electrónica  $   536.31     93     4.8
+      23  Organizador Premium Cóndor        Hogar        $    24.76     81     4.7
+       7  Juego de Mesa Pro Zenit           Juguetes     $    77.72    204     4.6
+      10  Laptop Clásico Pacífico           Electrónica  $  1065.38    267     4.5
+
+Comparación: mismos 50 precios como NÚMEROS SIMPLES (float)
+  Algoritmo     Números (µs)  Objetos (µs)  Diferencia
+  Merge Sort           35.81         37.92        5.9%
+  Quick Sort           23.68         26.04        9.9%
+  Heap Sort            41.11         44.19        7.5%
+
+==============================================================================
+PARTE 3: BÚSQUEDA
+==============================================================================
+
+3.1 Búsqueda Binaria por id (arreglo ordenado por id)
+     id  ¿Existe?  Comparaciones  Producto
+      8        Sí              6  Casco XL Andes
+     21        Sí              4  Balón Mini Cóndor
+     33        Sí              6  Guía de Viaje Ecológico Atlas
+     48        Sí              6  Teclado de Algodón Pacífico
+     42        Sí              5  Cámara Web Compacto Brisa
+      7        Sí              5  Juego de Mesa Pro Zenit
+     15        Sí              4  Reloj de Pared Clásico Cóndor
+     39        Sí              5  Carro a Control Ultra Andes
+     40        Sí              6  Tablet Pro Pacífico
+     36        Sí              5  Diccionario Pro Vértice
+    481        No              6  -
+    853        No              6  -
+    637        No              6  -
+    611        No              6  -
+    913        No              6  -
+    799        No              6  -
+    846        No              6  -
+    837        No              6  -
+    553        No              6  -
+    820        No              6  -
+
+  Tiempo total 10 búsquedas que EXISTEN:        3.99 µs  (lineal: 4.96 µs)
+  Tiempo total 10 búsquedas que NO EXISTEN:     4.64 µs  (lineal: 8.43 µs)
+  Comparaciones máximas binaria: 6  (log2(50) ≈ 5.6)
+
+3.2 Búsqueda Lineal por nombre (subcadena, sin distinguir mayúsculas)
+  Subcadena            Resultados  Ejemplo
+  pro                           5  Pesas Pro Atlas
+  nova                          5  Biografía de Algodón Nova
+  premium                       2  Organizador Premium Cóndor
+  libro                         3  Libro de Cocina Básico Pacífico
+  mini                          4  Balón Mini Cóndor
+  cóndor                        7  Organizador Premium Cóndor
+  balón                         2  Balón Ecológico Vértice
+  xl                            4  Cuerda para Saltar XL Andes
+  cuerda                        2  Cuerda para Saltar XL Andes
+  para                          2  Cuerda para Saltar XL Andes
+  televisor                     0  -
+  xyz                           0  -
+  refrigeradora                 0  -
+  celular                       0  -
+  perfume                       0  -
+  zapatos de cuero              0  -
+  impresora                     0  -
+  sofá                          0  -
+  anillo                        0  -
+  tostadora                     0  -
+
+  Tiempo total 10 búsquedas CON resultados:    47.45 µs
+  Tiempo total 10 búsquedas SIN resultados:    46.68 µs
+
+Resultados guardados en resultados.json
+Gráficos guardados en la carpeta graficos/

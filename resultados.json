@@ -1,0 +1,128 @@
+{
+  "ordenamiento": {
+    "Precio (ascendente)": {
+      "Merge Sort": {
+        "tiempo_us": 49.16,
+        "comparaciones": 219
+      },
+      "Quick Sort": {
+        "tiempo_us": 31.38,
+        "comparaciones": 313
+      },
+      "Heap Sort": {
+        "tiempo_us": 52.66,
+        "comparaciones": 420
+      }
+    },
+    "Calificación (descendente)": {
+      "Merge Sort": {
+        "tiempo_us": 49.05,
+        "comparaciones": 223
+      },
+      "Quick Sort": {
+        "tiempo_us": 32.6,
+        "comparaciones": 334
+      },
+      "Heap Sort": {
+        "tiempo_us": 53.44,
+        "comparaciones": 415
+      }
+    }
+  },
+  "numeros_vs_objetos": {
+    "Merge Sort": {
+      "numeros_us": 49.11,
+      "objetos_us": 49.16,
+      "diferencia_pct": 0.1
+    },
+    "Quick Sort": {
+      "numeros_us": 27.75,
+      "objetos_us": 31.38,
+      "diferencia_pct": 13.1
+    },
+    "Heap Sort": {
+      "numeros_us": 44.85,
+      "objetos_us": 52.66,
+      "diferencia_pct": 17.4
+    }
+  },
+  "busqueda": {
+    "ids_existen": [
+      8,
+      21,
+      33,
+      48,
+      42,
+      7,
+      15,
+      39,
+      40,
+      36
+    ],
+    "ids_no_existen": [
+      481,
+      853,
+      637,
+      611,
+      913,
+      799,
+      846,
+      837,
+      553,
+      820
+    ],
+    "binaria_existen_us": 4.23,
+    "binaria_no_existen_us": 4.39,
+    "lineal_id_existen_us": 6.04,
+    "lineal_id_no_existen_us": 8.73,
+    "comparaciones_binaria_max": 6,
+    "comparaciones_binaria": [
+      6,
+      4,
+      6,
+      6,
+      5,
+      5,
+      4,
+      5,
+      6,
+      5,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "subcadenas_con": [
+      "pro",
+      "nova",
+      "premium",
+      "libro",
+      "mini",
+      "cóndor",
+      "balón",
+      "xl",
+      "cuerda",
+      "para"
+    ],
+    "subcadenas_sin": [
+      "televisor",
+      "xyz",
+      "refrigeradora",
+      "celular",
+      "perfume",
+      "zapatos de cuero",
+      "impresora",
+      "sofá",
+      "anillo",
+      "tostadora"
+    ],
+    "nombre_con_us": 62.98,
+    "nombre_sin_us": 63.18
+  }
+}
